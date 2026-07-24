@@ -1,0 +1,3 @@
+Project Name: Git Portfolio
+
+This project is created to practice Git and GitHub concept.
