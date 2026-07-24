@@ -6,3 +6,4 @@ Week 1 learning
 - Git Branch
 - Git Merg
 - GitHub Push
+- Learn pull request and merge conflict
