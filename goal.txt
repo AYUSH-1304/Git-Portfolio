@@ -1,0 +1,6 @@
+Goals
+ 
+- Learn Git
+- Learn Github
+- Practice Branching
+- Practice Merging
