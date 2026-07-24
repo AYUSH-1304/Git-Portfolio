@@ -1,0 +1,8 @@
+Week 1 learning
+
+- Git Init
+- Git Add
+- Git Commit
+- Git Branch
+- Git Merg
+- GitHub Push
