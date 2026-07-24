@@ -6,3 +6,4 @@ Goals
 - Practice Merging
 - Learn Pull Request
 - Learn Merge Conflict
+- Learn GitHub Collaboration.
